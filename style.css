@@ -226,7 +226,6 @@ nav {
 
 .spotlight-info {
     text-align: left;
-    
 }
 
 .spotlight-info h2 {
@@ -272,7 +271,71 @@ nav {
 
 footer {
     background-color: black;
-    color: white;
+    color: #a9a9a9; 
+    padding: 50px 40px 20px 40px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #444;
+    gap: 20px;
+}
+
+.footer {
+    flex: 1;
+    min-width: 250px; 
+    padding: 0 15px;
+}
+
+.footer h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.footer.about p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.footer.links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer.links li {
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: #a9a9a9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #ff9800; 
+}
+
+.social-icons {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.social-icons a i {
+    font-size: 1.8rem; 
+}
+
+.footer-bottom {
     text-align: center;
-    padding: 20px;
+    font-size: 0.9rem;
+    color: #777;
 }
