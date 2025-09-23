@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Echoes of Earth</title>
+    <link rel="icon" type="image/png" href="echoes.png">
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <span class="logo-container">
+                <img src="echoes.png" alt="Logo" height="70px">
+                <span id="site_name">Echoes of Earth</span>
+            </span>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="contact-form">
+            <div class="form">
+                <h2>Send us a Message</h2>
+                <form>
+                    <div class="form-input">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-input">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-input">
+                        <label>Gender</label>
+                        <div class="gender-inputs">
+                            <input type="radio" id="male" name="gender" value="male">
+                            <label for="male">Male</label>
+                            <input type="radio" id="female" name="gender" value="female">
+                            <label for="female">Female</label>
+                            <input type="radio" id="other" name="gender" value="other">
+                            <label for="other">Other</label>
+                        </div>
+                    </div>
+
+                    <div class="form-input">
+                        <label for="country">Country</label>
+                        <select id="country" name="country">
+                            <option value="india">India</option>
+                            <option value="usa">United States</option>
+                            <option value="uk">United Kingdom</option>
+                            <option value="australia">Australia</option>
+                        </select>
+                    </div>
+
+                    <div class="form-input">
+                        <label for="message">Message</label>
+                        <textarea id="message" name="message" rows="5" required></textarea>
+                    </div>
+
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+
+            <div class="info-section">
+                <h2>Contact Information</h2>
+                <p>Have questions or want to collaborate? Reach out to us through any of the channels below.</p>
+                
+                <ul class="contact">
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="minhalnarsinh72@gmail.com">minhalnarsinh72@gmail.com</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="+91 8866967214">+91 8866967214</a>
+                    </li>
+                </ul>
+
+                <div class="social">
+                    <a href="https://github.com/NarsinhMinhal" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://leetcode.com/u/NarsinhMinhal/" title="LeetCode"><img src="https://tse4.mm.bing.net/th/id/OIP.Krkb-t8Wx1wlzRv9AfXj6QAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" width="35rem"></a>
+                    <a href="https://www.linkedin.com/in/minhal-narsinh" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="minhalnarsinh72@gmail.com" title="E-mail"><img src="https://static.vecteezy.com/system/resources/previews/021/514/701/non_2x/google-gmail-logo-symbol-design-illustration-with-black-background-free-vector.jpg" width="35rem"></a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer about">
+                <h3>Echoes of Earth</h3>
+                <p>Your personal guide to the most beautiful destinations around the world, focusing on authentic experiences and the stories that make each journey unique.</p>
+            </div>
+    
+            <div class="footer links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                </ul>
+            </div>
+    
+            <div class="footer social">
+                <h3>Follow Us</h3>
+                <div class="social-icons">
+                    <a href="https://github.com/NarsinhMinhal" title="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://leetcode.com/u/NarsinhMinhal/" title="LeetCode"><img src="https://tse4.mm.bing.net/th/id/OIP.Krkb-t8Wx1wlzRv9AfXj6QAAAA?rs=1&pid=ImgDetMain&o=7&rm=3" width="35rem"></a>
+                    <a href="https://www.linkedin.com/in/minhal-narsinh" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    <a href="minhalnarsinh72@gmail.com" title="E-mail"><img src="https://static.vecteezy.com/system/resources/previews/021/514/701/non_2x/google-gmail-logo-symbol-design-illustration-with-black-background-free-vector.jpg" width="35rem"></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Echoes of Earth. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f4f7;
+    color: #333;
+    line-height: 1.6;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    color: white;
+    background-color: black;
+    height: 80px;
+    padding: 0 40px;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#site_name {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 18px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid transparent;
+    transition: border-bottom 0.3s ease;
+}
+
+.nav-links a:hover {
+    color: #cccccc;
+    border-bottom: 2px solid white;
+}
+
+main {
+    padding: 40px 20px;
+}
+
+.contact-form {
+    display: flex;
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: #ffffff;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.form {
+    flex: 1.5; 
+    padding: 40px;
+}
+
+.form h2 {
+    font-size: 2rem;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.form-input {
+    margin-bottom: 20px;
+}
+
+.form-input label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: #555;
+}
+
+.form-input input,
+.form-input select,
+.form-input textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 1rem;
+    font-family: 'Poppins', sans-serif;
+}
+
+.gender-inputs {
+    display: flex;
+    align-items: center;
+}
+
+.gender-inputs input {
+    width: auto;
+    margin-right: 5px;
+}
+
+.gender-inputs label {
+    margin-right: 20px;
+    font-weight: 400;
+    margin-bottom: 0;
+}
+
+button[type="submit"] {
+    width: 100%;
+    padding: 15px;
+    background-color: #ff9800;
+    color: white;
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: #e68900;
+}
+
+.info-section {
+    flex: 1;
+    background-color: black;
+    color: #ffffff;
+    padding: 40px;
+}
+
+.info-section h2 {
+    font-size: 2rem;
+    color: #ffffff;
+    margin-bottom: 20px;
+    border-left: 4px solid transparent; 
+    padding-left: 10px;
+    transition: border-color 0.3s ease;
+}
+
+.info-section h2:hover {
+    border-color: #ff9800; 
+}
+
+.info-section p {
+    font-size: 1rem;
+    line-height: 1.7;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.contact {
+    list-style: none;
+    padding: 0;
+    margin-bottom: 30px;
+}
+
+.contact li {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.contact i{
+    font-size: 1.2rem;
+    color: #ff9800;
+    width: 30px; 
+}
+
+.contact a, .contact span {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.social {
+    display: flex;
+    gap: 20px;
+}
+
+.social a {
+    color: #ffffff;
+    font-size: 1.5rem;
+    transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.social a:hover {
+    color: #ff9800;
+    transform: translateY(-3px); 
+}
+
+footer {
+    background-color: black;
+    color: #a9a9a9; 
+    padding: 50px 40px 20px 40px;
+    font-family: 'Poppins', sans-serif;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-bottom: 30px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #444;
+    gap: 20px;
+}
+
+.footer {
+    flex: 1;
+    min-width: 250px; 
+    padding: 0 15px;
+}
+
+.footer h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+.footer.about p {
+    font-size: 0.9rem;
+    line-height: 1.7;
+}
+
+.footer.links ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer.links li {
+    margin-bottom: 10px;
+}
+
+.footer a {
+    color: #a9a9a9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.footer a:hover {
+    color: #ff9800; 
+}
+
+.social-icons {
+    display: flex;
+    align-items: flex-start;
+    gap: 20px;
+}
+
+.social-icons a i {
+    font-size: 1.8rem; 
+}
+
+.footer-bottom {
+    text-align: center;
+    font-size: 0.9rem;
+    color: #777;
+}
